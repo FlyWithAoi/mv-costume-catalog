@@ -53565,7 +53565,7 @@
     {
       "id": "hakaze-kaoru_blood-banquet-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 9,
+      "slot_order": 8,
       "costume_name": "ブラッドバンケット衣装",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -53580,12 +53580,12 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_halloween-bat-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 10,
+      "slot_order": 9,
       "costume_name": "ハロウィンバット",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -53600,32 +53600,32 @@
         "ハロウィン"
       ],
       "note_public": "",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_fuyajo-live-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 11,
+      "slot_order": 10,
       "costume_name": "不夜城ライブ衣装",
       "costume_group": "other",
-      "unlock_status": "card_missing",
-      "requestable": false,
+      "unlock_status": "unlocked",
+      "requestable": true,
       "images": {
         "icon": "hakaze-kaoru_fuyajo-live-01_icon.webp",
-        "front": null,
-        "back": null
+        "front": "hakaze-kaoru_fuyajo-live-01_front.webp",
+        "back": "hakaze-kaoru_fuyajo-live-01_back.webp"
       },
       "tags": [
         "カード衣装",
         "暫定分類"
       ],
-      "note_public": "カード未所持のため参考画像なし。",
-      "updated_at": "2026-08-16"
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_miwaku-anniversary-rock-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 12,
+      "slot_order": 11,
       "costume_name": "魅惑のアニバーサリーロック",
       "costume_group": "other",
       "unlock_status": "not_purchased",
@@ -53639,12 +53639,12 @@
         "暫定分類"
       ],
       "note_public": "未購入のため参考画像なし。",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_esmg-graphic-tshirt-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 15,
+      "slot_order": 14,
       "costume_name": "ESMGグラフィックTシャツ",
       "costume_group": "exchange",
       "unlock_status": "not_purchased",
@@ -53659,12 +53659,12 @@
         "ダイヤショップ"
       ],
       "note_public": "未購入のため参考画像なし。",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_phantom-thieves-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 13,
+      "slot_order": 12,
       "costume_name": "怪盗団衣装",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -53679,12 +53679,12 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-07-30"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_phantom-thieves-no-mask-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 14,
+      "slot_order": 13,
       "costume_name": "怪盗団衣装（マスクなし）",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -53699,12 +53699,12 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-07-30"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_gozen-jiai-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 17,
+      "slot_order": 16,
       "costume_name": "御前試合衣装",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -53719,51 +53719,51 @@
         "カード衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_bloom-idol-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 18,
+      "slot_order": 17,
       "costume_name": "ブルームアイドル衣装",
       "costume_group": "common",
-      "unlock_status": "locked",
-      "requestable": false,
+      "unlock_status": "unlocked",
+      "requestable": true,
       "images": {
         "icon": "hakaze-kaoru_bloom-idol-01_icon.webp",
-        "front": null,
-        "back": null
+        "front": "hakaze-kaoru_bloom-idol-01_front.webp",
+        "back": "hakaze-kaoru_bloom-idol-01_back.webp"
       },
       "tags": [
         "ブルーム"
       ],
-      "note_public": "未解放のため参考画像なし。",
-      "updated_at": "2026-08-16"
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_beast-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 19,
+      "slot_order": 18,
       "costume_name": "ビースト衣装",
       "costume_group": "other",
-      "unlock_status": "card_missing",
-      "requestable": false,
+      "unlock_status": "unlocked",
+      "requestable": true,
       "images": {
         "icon": "hakaze-kaoru_beast-01_icon.webp",
-        "front": null,
-        "back": null
+        "front": "hakaze-kaoru_beast-01_front.webp",
+        "back": "hakaze-kaoru_beast-01_back.webp"
       },
       "tags": [
         "カード衣装",
         "暫定分類"
       ],
-      "note_public": "カード未所持のため参考画像なし。",
-      "updated_at": "2026-08-16"
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_fusion-unit-undead-akatsuki-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 20,
+      "slot_order": 19,
       "costume_name": "FUSION UNIT(UNDEAD×紅月)衣装",
       "costume_group": "unit",
       "unlock_status": "not_purchased",
@@ -53775,12 +53775,12 @@
       },
       "tags": [],
       "note_public": "未購入のため参考画像なし。",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_easter-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 21,
+      "slot_order": 20,
       "costume_name": "復活祭衣装",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -53795,12 +53795,12 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_ss-kouhaku-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 22,
+      "slot_order": 21,
       "costume_name": "『SS』紅白衣装",
       "costume_group": "other",
       "unlock_status": "not_purchased",
@@ -53815,32 +53815,32 @@
         "ダイヤショップ"
       ],
       "note_public": "未購入のため参考画像なし。",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_sea-wind-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 23,
-      "costume_name": "シー・ウィンド衣装",
+      "slot_order": 22,
+      "costume_name": "シー・ウィンド",
       "costume_group": "other",
-      "unlock_status": "card_missing",
-      "requestable": false,
+      "unlock_status": "unlocked",
+      "requestable": true,
       "images": {
         "icon": "hakaze-kaoru_sea-wind-01_icon.webp",
-        "front": null,
-        "back": null
+        "front": "hakaze-kaoru_sea-wind-01_front.webp",
+        "back": "hakaze-kaoru_sea-wind-01_back.webp"
       },
       "tags": [
         "カード衣装",
         "暫定分類"
       ],
-      "note_public": "カード未所持のため参考画像なし。",
-      "updated_at": "2026-08-16"
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_anniversary-chance-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 24,
+      "slot_order": 23,
       "costume_name": "アニバーサリーChance",
       "costume_group": "campaign",
       "unlock_status": "unlocked",
@@ -53855,12 +53855,12 @@
         "配布衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_anniversary-777-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 25,
+      "slot_order": 24,
       "costume_name": "アニバーサリー777",
       "costume_group": "campaign",
       "unlock_status": "unlocked",
@@ -53876,12 +53876,12 @@
         "ダイヤショップ"
       ],
       "note_public": "",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_black-stage-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 26,
+      "slot_order": 25,
       "costume_name": "ブラックステージ",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -53896,12 +53896,12 @@
         "カード衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_black-stage-scr-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 27,
+      "slot_order": 26,
       "costume_name": "ブラックステージ衣装（SCR）",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -53915,12 +53915,12 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_bride-light-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 28,
+      "slot_order": 27,
       "costume_name": "ブライドライト衣装",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -53935,12 +53935,12 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_usa-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 29,
+      "slot_order": 28,
       "costume_name": "U.S.A.衣装",
       "costume_group": "other",
       "unlock_status": "card_missing",
@@ -53955,12 +53955,12 @@
         "カード衣装"
       ],
       "note_public": "カード未所持のため参考画像なし。",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_halloween-candle-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 30,
+      "slot_order": 29,
       "costume_name": "ハロウィンキャンドル",
       "costume_group": "campaign",
       "unlock_status": "unlocked",
@@ -53972,12 +53972,12 @@
       },
       "tags": [],
       "note_public": "",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_starlight-7th-live-tshirt-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 31,
+      "slot_order": 30,
       "costume_name": "スタライ7thライブTシャツ",
       "costume_group": "common",
       "unlock_status": "unlocked",
@@ -53989,12 +53989,12 @@
       },
       "tags": [],
       "note_public": "",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_newyear-rise-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 32,
+      "slot_order": 31,
       "costume_name": "ニューイヤーライズ",
       "costume_group": "campaign",
       "unlock_status": "not_purchased",
@@ -54010,12 +54010,12 @@
         "ダイヤショップ"
       ],
       "note_public": "未購入のため参考画像なし。",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_newyear-rise-cape-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 33,
+      "slot_order": 32,
       "costume_name": "ニューイヤーライズ（ケープ）",
       "costume_group": "campaign",
       "unlock_status": "unlocked",
@@ -54027,12 +54027,12 @@
       },
       "tags": [],
       "note_public": "",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_scorpio-poison-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 34,
+      "slot_order": 33,
       "costume_name": "スコルピオの毒衣装",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -54047,7 +54047,27 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": "hakaze-kaoru_scorpio-poison-scr-01",
+      "idol_slug": "hakaze-kaoru",
+      "slot_order": 34,
+      "costume_name": "スコルピオの毒衣装（SCR）",
+      "costume_group": "other",
+      "unlock_status": "unlocked",
+      "requestable": true,
+      "images": {
+        "icon": "hakaze-kaoru_scorpio-poison-scr-01_icon.webp",
+        "front": "hakaze-kaoru_scorpio-poison-scr-01_front.webp",
+        "back": "hakaze-kaoru_scorpio-poison-scr-01_back.webp"
+      },
+      "tags": [
+        "カード衣装",
+        "暫定分類"
+      ],
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_training-wear-01",
@@ -54225,18 +54245,18 @@
       "slot_order": 45,
       "costume_name": "インテリジェンス衣装",
       "costume_group": "other",
-      "unlock_status": "card_missing",
-      "requestable": false,
+      "unlock_status": "unlocked",
+      "requestable": true,
       "images": {
         "icon": "hakaze-kaoru_intelligence-01_icon.webp",
-        "front": null,
-        "back": null
+        "front": "hakaze-kaoru_intelligence-01_front.webp",
+        "back": "hakaze-kaoru_intelligence-01_back.webp"
       },
       "tags": [
         "暫定分類"
       ],
-      "note_public": "カード未所持のため参考画像なし。",
-      "updated_at": "2026-08-16"
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_swing-night-01",
@@ -54244,19 +54264,19 @@
       "slot_order": 46,
       "costume_name": "SWING NIGHT衣装",
       "costume_group": "other",
-      "unlock_status": "card_missing",
-      "requestable": false,
+      "unlock_status": "unlocked",
+      "requestable": true,
       "images": {
         "icon": "hakaze-kaoru_swing-night-01_icon.webp",
-        "front": null,
-        "back": null
+        "front": "hakaze-kaoru_swing-night-01_front.webp",
+        "back": "hakaze-kaoru_swing-night-01_back.webp"
       },
       "tags": [
         "カード衣装",
         "暫定分類"
       ],
-      "note_public": "カード未所持のため参考画像なし。",
-      "updated_at": "2026-08-16"
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_anniversary-challenge-scr-01",
@@ -54338,7 +54358,7 @@
     {
       "id": "hakaze-kaoru_pilot-suit-01",
       "idol_slug": "hakaze-kaoru",
-      "slot_order": 16,
+      "slot_order": 15,
       "costume_name": "パイロットスーツ",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -54352,7 +54372,7 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-08-16"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hakaze-kaoru_kogare-no-shou-01",
@@ -54627,9 +54647,28 @@
       "updated_at": "2026-07-30"
     },
     {
-      "id": "hakaze-kaoru_jinbei-fireworks-01",
+      "id": "hakaze-kaoru_mm-undead-01",
       "idol_slug": "hakaze-kaoru",
       "slot_order": 71,
+      "costume_name": "MM UNDEAD衣装",
+      "costume_group": "other",
+      "unlock_status": "unlocked",
+      "requestable": true,
+      "images": {
+        "icon": "hakaze-kaoru_mm-undead-01_icon.webp",
+        "front": "hakaze-kaoru_mm-undead-01_front.webp",
+        "back": "hakaze-kaoru_mm-undead-01_back.webp"
+      },
+      "tags": [
+        "暫定分類"
+      ],
+      "note_public": "",
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": "hakaze-kaoru_jinbei-fireworks-01",
+      "idol_slug": "hakaze-kaoru",
+      "slot_order": 72,
       "costume_name": "甚平（花火）",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -54643,7 +54682,7 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-07-30"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "oogami-koga_common-scr-01",
