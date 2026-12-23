@@ -31172,9 +31172,28 @@
       "updated_at": "2026-07-25"
     },
     {
-      "id": "tomoe-hiyori_jinbei-fireworks-01",
+      "id": "tomoe-hiyori_mm-eden-01",
       "idol_slug": "tomoe-hiyori",
       "slot_order": 70,
+      "costume_name": "MM Eden衣装",
+      "costume_group": "other",
+      "unlock_status": "unlocked",
+      "requestable": true,
+      "images": {
+        "icon": "tomoe-hiyori_mm-eden-01_icon.webp",
+        "front": "tomoe-hiyori_mm-eden-01_front.webp",
+        "back": "tomoe-hiyori_mm-eden-01_back.webp"
+      },
+      "tags": [
+        "暫定分類"
+      ],
+      "note_public": "",
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": "tomoe-hiyori_jinbei-fireworks-01",
+      "idol_slug": "tomoe-hiyori",
+      "slot_order": 71,
       "costume_name": "甚平（花火）",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -31188,7 +31207,7 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-07-25"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "saegusa-ibara_common-scr-01",
@@ -33699,9 +33718,28 @@
       "updated_at": "2026-07-25"
     },
     {
-      "id": "sazanami-jun_jinbei-fireworks-01",
+      "id": "sazanami-jun_mm-eden-01",
       "idol_slug": "sazanami-jun",
       "slot_order": 70,
+      "costume_name": "MM Eden衣装",
+      "costume_group": "other",
+      "unlock_status": "unlocked",
+      "requestable": true,
+      "images": {
+        "icon": "sazanami-jun_mm-eden-01_icon.webp",
+        "front": "sazanami-jun_mm-eden-01_front.webp",
+        "back": "sazanami-jun_mm-eden-01_back.webp"
+      },
+      "tags": [
+        "暫定分類"
+      ],
+      "note_public": "",
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": "sazanami-jun_jinbei-fireworks-01",
+      "idol_slug": "sazanami-jun",
+      "slot_order": 71,
       "costume_name": "甚平（花火）",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -33715,7 +33753,7 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-07-25"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hasumi-keito_common-scr-01",
