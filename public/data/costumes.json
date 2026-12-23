@@ -54722,7 +54722,7 @@
       "id": "oogami-koga_dangerous-rock-01",
       "idol_slug": "oogami-koga",
       "slot_order": 6,
-      "costume_name": "デンジャラスロック衣装",
+      "costume_name": "デンジャラスロック",
       "costume_group": "other",
       "unlock_status": "unlocked",
       "requestable": true,
@@ -54735,7 +54735,7 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-07-30"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "oogami-koga_choshoku-anniversary-suit-01",
@@ -55900,9 +55900,28 @@
       "updated_at": "2026-07-30"
     },
     {
-      "id": "oogami-koga_jinbei-fireworks-01",
+      "id": "oogami-koga_mm-undead-01",
       "idol_slug": "oogami-koga",
       "slot_order": 69,
+      "costume_name": "MM UNDEAD衣装",
+      "costume_group": "other",
+      "unlock_status": "unlocked",
+      "requestable": true,
+      "images": {
+        "icon": "oogami-koga_mm-undead-01_icon.webp",
+        "front": "oogami-koga_mm-undead-01_front.webp",
+        "back": "oogami-koga_mm-undead-01_back.webp"
+      },
+      "tags": [
+        "暫定分類"
+      ],
+      "note_public": "",
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": "oogami-koga_jinbei-fireworks-01",
+      "idol_slug": "oogami-koga",
+      "slot_order": 70,
       "costume_name": "甚平（花火）",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -55916,7 +55935,7 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-07-30"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "oogami-koga_yukata-seigaiha-01",
@@ -56153,18 +56172,18 @@
       "slot_order": 14,
       "costume_name": "ビヨンド・ザ・ボーダー",
       "costume_group": "other",
-      "unlock_status": "card_missing",
-      "requestable": false,
+      "unlock_status": "unlocked",
+      "requestable": true,
       "images": {
         "icon": "otogari-adonis_beyond-the-border-01_icon.webp",
-        "front": null,
-        "back": null
+        "front": "otogari-adonis_beyond-the-border-01_front.webp",
+        "back": "otogari-adonis_beyond-the-border-01_back.webp"
       },
       "tags": [
         "暫定分類"
       ],
-      "note_public": "カード未所持のため参考画像なし。",
-      "updated_at": "2026-08-12"
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "otogari-adonis_gozen-jiai-01",
@@ -57234,9 +57253,28 @@
       "updated_at": "2026-09-29"
     },
     {
-      "id": "otogari-adonis_jinbei-fireworks-01",
+      "id": "otogari-adonis_mm-undead-01",
       "idol_slug": "otogari-adonis",
       "slot_order": 70,
+      "costume_name": "MM UNDEAD衣装",
+      "costume_group": "other",
+      "unlock_status": "unlocked",
+      "requestable": true,
+      "images": {
+        "icon": "otogari-adonis_mm-undead-01_icon.webp",
+        "front": "otogari-adonis_mm-undead-01_front.webp",
+        "back": "otogari-adonis_mm-undead-01_back.webp"
+      },
+      "tags": [
+        "暫定分類"
+      ],
+      "note_public": "",
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": "otogari-adonis_jinbei-fireworks-01",
+      "idol_slug": "otogari-adonis",
+      "slot_order": 71,
       "costume_name": "甚平（花火）",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -57250,7 +57288,7 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-08-12"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "sakuma-rei_choushoku-anniversary-suit-01",
