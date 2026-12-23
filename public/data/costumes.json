@@ -12573,6 +12573,27 @@
       "updated_at": "2026-12-23"
     },
     {
+      "id": "itsuki-shu_vanquish-scr-01",
+      "idol_slug": "itsuki-shu",
+      "slot_order": 47,
+      "costume_name": "VANQUISH衣装（SCR）",
+      "costume_group": "other",
+      "unlock_status": "unlocked",
+      "requestable": true,
+      "images": {
+        "icon": "itsuki-shu_vanquish-scr-01_icon.webp",
+        "front": "itsuki-shu_vanquish-scr-01_front.webp",
+        "back": "itsuki-shu_vanquish-scr-01_back.webp"
+      },
+      "tags": [
+        "暫定分類",
+        "カード衣装",
+        "SCR"
+      ],
+      "note_public": "",
+      "updated_at": "2026-12-23"
+    },
+    {
       "id": "itsuki-shu_halloween-wing-01",
       "idol_slug": "itsuki-shu",
       "slot_order": 48,
