@@ -11823,19 +11823,19 @@
       "slot_order": 7,
       "costume_name": "ネヴァーランド衣装",
       "costume_group": "other",
-      "unlock_status": "card_missing",
-      "requestable": false,
+      "unlock_status": "unlocked",
+      "requestable": true,
       "images": {
         "icon": "itsuki-shu_neverland-01_icon.webp",
-        "front": null,
-        "back": null
+        "front": "itsuki-shu_neverland-01_front.webp",
+        "back": "itsuki-shu_neverland-01_back.webp"
       },
       "tags": [
         "暫定分類",
         "カード衣装"
       ],
-      "note_public": "未所持のため参考画像なし。",
-      "updated_at": "2026-07-17"
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_steampunk-01",
@@ -12080,19 +12080,19 @@
       "slot_order": 20,
       "costume_name": "エルミタージュ衣装",
       "costume_group": "other",
-      "unlock_status": "card_missing",
-      "requestable": false,
+      "unlock_status": "unlocked",
+      "requestable": true,
       "images": {
         "icon": "itsuki-shu_hermitage-01_icon.webp",
-        "front": null,
-        "back": null
+        "front": "itsuki-shu_hermitage-01_front.webp",
+        "back": "itsuki-shu_hermitage-01_back.webp"
       },
       "tags": [
         "暫定分類",
         "カード衣装"
       ],
-      "note_public": "未所持のため参考画像なし。",
-      "updated_at": "2026-07-17"
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_anniversary-chance-01",
@@ -12158,7 +12158,7 @@
     {
       "id": "itsuki-shu_yukyo-seishun-ka-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 24,
+      "slot_order": 25,
       "costume_name": "勇侠青春謳衣装",
       "costume_group": "other",
       "unlock_status": "card_missing",
@@ -12173,12 +12173,12 @@
         "カード衣装"
       ],
       "note_public": "未所持のため参考画像なし。",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_halloween-candle-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 25,
+      "slot_order": 26,
       "costume_name": "ハロウィンキャンドル",
       "costume_group": "campaign",
       "unlock_status": "unlocked",
@@ -12190,12 +12190,12 @@
       },
       "tags": [],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_blend-plus-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 26,
+      "slot_order": 27,
       "costume_name": "BLEND+衣装",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12210,12 +12210,12 @@
         "カード衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_starlight-7th-live-tshirt-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 27,
+      "slot_order": 28,
       "costume_name": "スタライ7thライブTシャツ",
       "costume_group": "common",
       "unlock_status": "unlocked",
@@ -12227,12 +12227,12 @@
       },
       "tags": [],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_newyear-rise-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 28,
+      "slot_order": 29,
       "costume_name": "ニューイヤーライズ",
       "costume_group": "campaign",
       "unlock_status": "not_purchased",
@@ -12248,32 +12248,32 @@
         "ダイヤショップ"
       ],
       "note_public": "未購入のため参考画像なし。",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_machina-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 29,
+      "slot_order": 30,
       "costume_name": "マキナ衣装",
       "costume_group": "other",
-      "unlock_status": "card_missing",
-      "requestable": false,
+      "unlock_status": "unlocked",
+      "requestable": true,
       "images": {
         "icon": "itsuki-shu_machina-01_icon.webp",
-        "front": null,
-        "back": null
+        "front": "itsuki-shu_machina-01_front.webp",
+        "back": "itsuki-shu_machina-01_back.webp"
       },
       "tags": [
         "暫定分類",
         "カード衣装"
       ],
-      "note_public": "未所持のため参考画像なし。",
-      "updated_at": "2026-07-17"
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_newyear-rise-cape-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 30,
+      "slot_order": 31,
       "costume_name": "ニューイヤーライズ（ケープ）",
       "costume_group": "campaign",
       "unlock_status": "unlocked",
@@ -12285,12 +12285,12 @@
       },
       "tags": [],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_training-wear-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 31,
+      "slot_order": 32,
       "costume_name": "トレーニングウェア",
       "costume_group": "common",
       "unlock_status": "unlocked",
@@ -12302,12 +12302,12 @@
       },
       "tags": [],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_five-eccentrics-stage-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 32,
+      "slot_order": 33,
       "costume_name": "五奇人ステージ衣装",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12322,32 +12322,32 @@
         "カード衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_altered-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 33,
+      "slot_order": 34,
       "costume_name": "『オルタード』衣装",
       "costume_group": "other",
-      "unlock_status": "card_missing",
-      "requestable": false,
+      "unlock_status": "unlocked",
+      "requestable": true,
       "images": {
         "icon": "itsuki-shu_altered-01_icon.webp",
-        "front": null,
-        "back": null
+        "front": "itsuki-shu_altered-01_front.webp",
+        "back": "itsuki-shu_altered-01_back.webp"
       },
       "tags": [
         "暫定分類",
         "カード衣装"
       ],
-      "note_public": "未所持のため参考画像なし。",
-      "updated_at": "2026-07-17"
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_bloom-idol-scr-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 34,
+      "slot_order": 35,
       "costume_name": "ブルームアイドル衣装（SCR）",
       "costume_group": "common",
       "unlock_status": "locked",
@@ -12362,12 +12362,12 @@
         "SCR"
       ],
       "note_public": "未解放のため参考画像なし。",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_anniversary-love-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 35,
+      "slot_order": 36,
       "costume_name": "アニバーサリーラブ",
       "costume_group": "campaign",
       "unlock_status": "unlocked",
@@ -12379,12 +12379,12 @@
       },
       "tags": [],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_shinsekai-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 36,
+      "slot_order": 37,
       "costume_name": "シンセカイ衣装",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12399,32 +12399,32 @@
         "カード衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_raison-detre-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 37,
+      "slot_order": 38,
       "costume_name": "レゾンデートル衣装",
       "costume_group": "other",
-      "unlock_status": "card_missing",
-      "requestable": false,
+      "unlock_status": "unlocked",
+      "requestable": true,
       "images": {
         "icon": "itsuki-shu_raison-detre-01_icon.webp",
-        "front": null,
-        "back": null
+        "front": "itsuki-shu_raison-detre-01_front.webp",
+        "back": "itsuki-shu_raison-detre-01_back.webp"
       },
       "tags": [
         "暫定分類",
         "カード衣装"
       ],
-      "note_public": "未所持のため参考画像なし。",
-      "updated_at": "2026-07-17"
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_album-trip-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 38,
+      "slot_order": 39,
       "costume_name": "アルバム「TRIP」衣装",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12439,12 +12439,12 @@
         "カード衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_newyear-rise-silver-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 39,
+      "slot_order": 40,
       "costume_name": "ニューイヤーライズ（白銀）",
       "costume_group": "campaign",
       "unlock_status": "not_purchased",
@@ -12456,12 +12456,12 @@
       },
       "tags": [],
       "note_public": "未購入のため参考画像なし。",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_douce-melodie-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 40,
+      "slot_order": 41,
       "costume_name": "douce mélodie",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12476,12 +12476,12 @@
         "カード衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_scramble-gakuen-boys-uniform-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 41,
+      "slot_order": 42,
       "costume_name": "私立すくらんぶる学園男子制服",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12495,12 +12495,12 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_anniversary-challenge-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 42,
+      "slot_order": 43,
       "costume_name": "アニバーサリーチャレンジ",
       "costume_group": "campaign",
       "unlock_status": "not_purchased",
@@ -12514,12 +12514,12 @@
         "ダイヤショップ"
       ],
       "note_public": "未購入のため参考画像なし。",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_twilight-idol-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 43,
+      "slot_order": 44,
       "costume_name": "トワイライトアイドル衣装",
       "costume_group": "common",
       "unlock_status": "locked",
@@ -12531,12 +12531,12 @@
       },
       "tags": [],
       "note_public": "未解放のため参考画像なし。",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_anniversary-challenge-scr-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 44,
+      "slot_order": 45,
       "costume_name": "アニバーサリーチャレンジ（SCR）",
       "costume_group": "campaign",
       "unlock_status": "unlocked",
@@ -12550,12 +12550,12 @@
         "SCR"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_vanquish-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 45,
+      "slot_order": 46,
       "costume_name": "VANQUISH衣装",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12570,12 +12570,12 @@
         "カード衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_halloween-wing-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 46,
+      "slot_order": 48,
       "costume_name": "ハロウィンウィング",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12589,12 +12589,12 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_halloween-costume-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 47,
+      "slot_order": 49,
       "costume_name": "ハロウィン衣装",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12609,12 +12609,12 @@
         "カード衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_starlight-9th-live-tshirt-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 48,
+      "slot_order": 50,
       "costume_name": "スタライ9thライブTシャツ",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12631,12 +12631,12 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_newyear-rise-first-love-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 49,
+      "slot_order": 51,
       "costume_name": "ニューイヤーライズ（初恋）",
       "costume_group": "campaign",
       "unlock_status": "unlocked",
@@ -12652,12 +12652,12 @@
         "ダイヤショップ"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_hoshi-no-meido-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 50,
+      "slot_order": 52,
       "costume_name": "星の鳴動衣装",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12672,12 +12672,12 @@
         "カード衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_colorful-music-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 51,
+      "slot_order": 53,
       "costume_name": "カラフルミュージック",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12691,12 +12691,12 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_valkyrie-hoodie-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 52,
+      "slot_order": 54,
       "costume_name": "Valkyrieフーディ",
       "costume_group": "unit",
       "unlock_status": "unlocked",
@@ -12711,12 +12711,12 @@
         "カード衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_twilight-idol-scr-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 53,
+      "slot_order": 55,
       "costume_name": "トワイライトアイドル衣装（SCR）",
       "costume_group": "common",
       "unlock_status": "locked",
@@ -12730,12 +12730,12 @@
         "SCR"
       ],
       "note_public": "未解放のため参考画像なし。",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_jinbei-goldfish-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 54,
+      "slot_order": 56,
       "costume_name": "甚平（金魚）",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12749,12 +12749,12 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_iridescent-light-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 55,
+      "slot_order": 57,
       "costume_name": "イリディセントライト",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12769,12 +12769,12 @@
         "カード衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_caelum-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 56,
+      "slot_order": 58,
       "costume_name": "Caelum",
       "costume_group": "exchange",
       "unlock_status": "unlocked",
@@ -12788,12 +12788,33 @@
         "交換衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": "itsuki-shu_iridescent-light-scr-01",
+      "idol_slug": "itsuki-shu",
+      "slot_order": 59,
+      "costume_name": "イリディセントライト（SCR）",
+      "costume_group": "other",
+      "unlock_status": "unlocked",
+      "requestable": true,
+      "images": {
+        "icon": "itsuki-shu_iridescent-light-scr-01_icon.webp",
+        "front": "itsuki-shu_iridescent-light-scr-01_front.webp",
+        "back": "itsuki-shu_iridescent-light-scr-01_back.webp"
+      },
+      "tags": [
+        "暫定分類",
+        "カード衣装",
+        "SCR"
+      ],
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_its-knot-lov-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 57,
+      "slot_order": 60,
       "costume_name": "It's (k)not lov?衣装",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12808,12 +12829,12 @@
         "カード衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_halloween-wing-angel-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 58,
+      "slot_order": 61,
       "costume_name": "ハロウィンウィング（天使）",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12827,12 +12848,12 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_rewinds-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 59,
+      "slot_order": 62,
       "costume_name": "Rewinds衣装",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12847,12 +12868,12 @@
         "カード衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_terra-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 60,
+      "slot_order": 63,
       "costume_name": "Terra",
       "costume_group": "exchange",
       "unlock_status": "unlocked",
@@ -12866,12 +12887,12 @@
         "交換衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_shining-star-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 61,
+      "slot_order": 64,
       "costume_name": "Shining Star衣装",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12885,12 +12906,12 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_starlight-10th-live-tshirt-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 62,
+      "slot_order": 65,
       "costume_name": "スタライ10thライブTシャツ",
       "costume_group": "common",
       "unlock_status": "not_purchased",
@@ -12905,12 +12926,12 @@
         "ライブ"
       ],
       "note_public": "未購入のため参考画像なし。",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_anniversary-agent-red-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 63,
+      "slot_order": 66,
       "costume_name": "アニバーサリーエージェント（赤）",
       "costume_group": "campaign",
       "unlock_status": "unlocked",
@@ -12925,12 +12946,12 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_mare-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 64,
+      "slot_order": 67,
       "costume_name": "Mare",
       "costume_group": "exchange",
       "unlock_status": "unlocked",
@@ -12944,12 +12965,12 @@
         "交換衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_moeru-kuroyuri-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 65,
+      "slot_order": 68,
       "costume_name": "燃える黒百合",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12964,12 +12985,12 @@
         "カード衣装"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "itsuki-shu_jinbei-fireworks-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 67,
+      "slot_order": 70,
       "costume_name": "甚平（花火）",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -12983,7 +13004,7 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-07-17"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "kagehira-mika_common-scr-01",
@@ -29880,9 +29901,28 @@
       "updated_at": "2026-07-25"
     },
     {
+      "id": "ran-nagisa_mm-eden-01",
+      "idol_slug": "ran-nagisa",
+      "slot_order": 71,
+      "costume_name": "MM Eden衣装",
+      "costume_group": "other",
+      "unlock_status": "unlocked",
+      "requestable": true,
+      "images": {
+        "icon": "ran-nagisa_mm-eden-01_icon.webp",
+        "front": "ran-nagisa_mm-eden-01_front.webp",
+        "back": "ran-nagisa_mm-eden-01_back.webp"
+      },
+      "tags": [
+        "暫定分類"
+      ],
+      "note_public": "",
+      "updated_at": "2026-12-23"
+    },
+    {
       "id": "ran-nagisa_jinbei-fireworks-01",
       "idol_slug": "ran-nagisa",
-      "slot_order": 69,
+      "slot_order": 72,
       "costume_name": "甚平（花火）",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -29896,7 +29936,7 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-07-25"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "tomoe-hiyori_common-scr-01",
@@ -32425,9 +32465,28 @@
       "updated_at": "2026-07-25"
     },
     {
+      "id": "saegusa-ibara_mm-eden-01",
+      "idol_slug": "saegusa-ibara",
+      "slot_order": 70,
+      "costume_name": "MM Eden衣装",
+      "costume_group": "other",
+      "unlock_status": "unlocked",
+      "requestable": true,
+      "images": {
+        "icon": "saegusa-ibara_mm-eden-01_icon.webp",
+        "front": "saegusa-ibara_mm-eden-01_front.webp",
+        "back": "saegusa-ibara_mm-eden-01_back.webp"
+      },
+      "tags": [
+        "暫定分類"
+      ],
+      "note_public": "",
+      "updated_at": "2026-12-23"
+    },
+    {
       "id": "saegusa-ibara_jinbei-fireworks-01",
       "idol_slug": "saegusa-ibara",
-      "slot_order": 67,
+      "slot_order": 71,
       "costume_name": "甚平（花火）",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -32441,7 +32500,7 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-07-25"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "sazanami-jun_common-scr-01",
@@ -68768,15 +68827,19 @@
     {
       "id": "itsuki-shu_mm-valkyrie-01",
       "idol_slug": "itsuki-shu",
-      "slot_order": 66,
+      "slot_order": 69,
       "costume_name": "MM Valkyrie衣装",
       "costume_group": "unit",
       "unlock_status": "unlocked",
       "requestable": true,
-      "images": {"icon": "itsuki-shu_mm-valkyrie-01_icon.webp", "front": "itsuki-shu_mm-valkyrie-01_front.webp", "back": "itsuki-shu_mm-valkyrie-01_back.webp"},
+      "images": {
+        "icon": "itsuki-shu_mm-valkyrie-01_icon.webp",
+        "front": "itsuki-shu_mm-valkyrie-01_front.webp",
+        "back": "itsuki-shu_mm-valkyrie-01_back.webp"
+      },
       "tags": [],
       "note_public": "",
-      "updated_at": "2026-08-25"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "sakuma-ritsu_homie-01",
