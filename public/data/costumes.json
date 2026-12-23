@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-23",
+  "updated_at": "2026-12-23",
   "costumes": [
     {
       "id": "hibiki-wataru_common-01",
@@ -57277,19 +57277,19 @@
       "slot_order": 9,
       "costume_name": "不夜城ライブ衣装",
       "costume_group": "other",
-      "unlock_status": "card_missing",
-      "requestable": false,
+      "unlock_status": "unlocked",
+      "requestable": true,
       "images": {
         "icon": "sakuma-rei_fuyajo-live-01_icon.webp",
-        "front": null,
-        "back": null
+        "front": "sakuma-rei_fuyajo-live-01_front.webp",
+        "back": "sakuma-rei_fuyajo-live-01_back.webp"
       },
       "tags": [
         "カード衣装",
         "暫定分類"
       ],
-      "note_public": "カード未所持のため参考画像なし。",
-      "updated_at": "2026-08-13"
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "sakuma-rei_miwaku-anniversary-rock-01",
@@ -57394,18 +57394,18 @@
       "slot_order": 15,
       "costume_name": "ブルームアイドル衣装",
       "costume_group": "common",
-      "unlock_status": "not_purchased",
-      "requestable": false,
+      "unlock_status": "unlocked",
+      "requestable": true,
       "images": {
         "icon": "sakuma-rei_bloom-idol-01_icon.webp",
-        "front": null,
-        "back": null
+        "front": "sakuma-rei_bloom-idol-01_front.webp",
+        "back": "sakuma-rei_bloom-idol-01_back.webp"
       },
       "tags": [
         "ブルーム"
       ],
-      "note_public": "未購入のため参考画像なし。",
-      "updated_at": "2026-08-13"
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "sakuma-rei_beast-01",
@@ -57413,19 +57413,19 @@
       "slot_order": 16,
       "costume_name": "ビースト衣装",
       "costume_group": "other",
-      "unlock_status": "card_missing",
-      "requestable": false,
+      "unlock_status": "unlocked",
+      "requestable": true,
       "images": {
         "icon": "sakuma-rei_beast-01_icon.webp",
-        "front": null,
-        "back": null
+        "front": "sakuma-rei_beast-01_front.webp",
+        "back": "sakuma-rei_beast-01_back.webp"
       },
       "tags": [
         "カード衣装",
         "暫定分類"
       ],
-      "note_public": "カード未所持のため参考画像なし。",
-      "updated_at": "2026-08-13"
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "sakuma-rei_fusion-undead-kogetsu-01",
@@ -57592,19 +57592,19 @@
       "slot_order": 25,
       "costume_name": "U.S.A.衣装",
       "costume_group": "other",
-      "unlock_status": "card_missing",
-      "requestable": false,
+      "unlock_status": "unlocked",
+      "requestable": true,
       "images": {
         "icon": "sakuma-rei_usa-01_icon.webp",
-        "front": null,
-        "back": null
+        "front": "sakuma-rei_usa-01_front.webp",
+        "back": "sakuma-rei_usa-01_back.webp"
       },
       "tags": [
         "暫定分類",
         "カード衣装"
       ],
-      "note_public": "カード未所持のため参考画像なし。",
-      "updated_at": "2026-08-13"
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "sakuma-rei_white-moon-01",
@@ -57747,18 +57747,18 @@
       "slot_order": 33,
       "costume_name": "『オルタード』衣装",
       "costume_group": "other",
-      "unlock_status": "not_purchased",
-      "requestable": false,
+      "unlock_status": "unlocked",
+      "requestable": true,
       "images": {
         "icon": "sakuma-rei_altered-01_icon.webp",
-        "front": null,
-        "back": null
+        "front": "sakuma-rei_altered-01_front.webp",
+        "back": "sakuma-rei_altered-01_back.webp"
       },
       "tags": [
         "暫定分類"
       ],
-      "note_public": "未購入のため参考画像なし。",
-      "updated_at": "2026-08-13"
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "sakuma-rei_bloom-idol-scr-01",
@@ -57956,19 +57956,19 @@
       "slot_order": 44,
       "costume_name": "SWING NIGHT衣装",
       "costume_group": "other",
-      "unlock_status": "card_missing",
-      "requestable": false,
+      "unlock_status": "unlocked",
+      "requestable": true,
       "images": {
         "icon": "sakuma-rei_swing-night-01_icon.webp",
-        "front": null,
-        "back": null
+        "front": "sakuma-rei_swing-night-01_front.webp",
+        "back": "sakuma-rei_swing-night-01_back.webp"
       },
       "tags": [
         "カード衣装",
         "暫定分類"
       ],
-      "note_public": "カード未所持のため参考画像なし。",
-      "updated_at": "2026-08-13"
+      "note_public": "",
+      "updated_at": "2026-12-23"
     },
     {
       "id": "sakuma-rei_anniversary-challenge-scr-01",
@@ -58224,9 +58224,28 @@
       "updated_at": "2026-08-13"
     },
     {
-      "id": "sakuma-rei_jinbei-fireworks-01",
+      "id": "sakuma-rei_mm-undead-01",
       "idol_slug": "sakuma-rei",
       "slot_order": 69,
+      "costume_name": "MM UNDEAD衣装",
+      "costume_group": "other",
+      "unlock_status": "unlocked",
+      "requestable": true,
+      "images": {
+        "icon": "sakuma-rei_mm-undead-01_icon.webp",
+        "front": "sakuma-rei_mm-undead-01_front.webp",
+        "back": "sakuma-rei_mm-undead-01_back.webp"
+      },
+      "tags": [
+        "暫定分類"
+      ],
+      "note_public": "",
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": "sakuma-rei_jinbei-fireworks-01",
+      "idol_slug": "sakuma-rei",
+      "slot_order": 70,
       "costume_name": "甚平（花火）",
       "costume_group": "other",
       "unlock_status": "unlocked",
@@ -58240,7 +58259,7 @@
         "暫定分類"
       ],
       "note_public": "",
-      "updated_at": "2026-08-13"
+      "updated_at": "2026-12-23"
     },
     {
       "id": "sakuma-rei_uta-no-oniisan-01",
